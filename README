@@ -1,0 +1,60 @@
+#ATM Simulator
+
+This is a simple console-based ATM simulator written in C.
+
+## Features
+
+Withdraw money – Take out money from your account.
+
+Deposit money – Add money to your account.
+
+Check account balance – View your current balance.
+
+Money transfer – Send money to another user.
+
+Last 10 transactions – See the last 10 operations you performed.
+
+Exit – Safely close the program
+
+## How to Use
+
+    Run the program.
+
+    Log in with your account ID.
+
+    Select the desired operation from the menu
+1: Withdraw money
+2: Deposit
+3: Check inventory
+4: Money transfer
+5: Last 10 transactions
+6: Exit
+
+    Follow on-screen instructions for each operation.
+
+    To exit, choose option 6
+---
+
+## How to Compile
+bash
+gcc main.c atm.c myproc.c -o atm
+
+
+## Data File (info.txt)
+
+The program uses info.txt to store user accounts. Each line represents one account:
+
+FirstName LastName ID AccountType CardNumber Balance ExtraField
+
+Example:
+AZIZBEK ERGASHEV 14012664 bank 96547812 16000 1002664
+MUAZZAMHON AHMADALIEVA 16012784 tjrt 74563196 11000 1990
+
+
+## Notes
+
+The program tracks only the last 10 transactions per user.
+
+Make sure info.txt is correctly formatted.
+
+Use integer inputs for menu selections. Invalid input returns you to the menu
